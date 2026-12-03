@@ -74,12 +74,12 @@ def is_correct(question: dict, predicted, truth) -> bool:
     """Whether a predicted answer counts as right.
 
     Counts may be off by 10% (at least 1), times by 1 second; anything else must match.
+    A missing or non-numeric answer to a count or time question is wrong.
     """
     kind = question["answer_type"]
-    if kind == "count":
-        return abs(predicted - truth) <= max(1, 0.1 * truth)
-    if kind == "seconds":
-        if predicted is None or truth is None:
+    if kind in ("count", "seconds"):
+        if not isinstance(predicted, (int, float)) or truth is None:
             return predicted is None and truth is None
-        return abs(predicted - truth) <= 1.0
+        tolerance = max(1, 0.1 * truth) if kind == "count" else 1.0
+        return abs(predicted - truth) <= tolerance
     return str(predicted).lower() == str(truth).lower()
