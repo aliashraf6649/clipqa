@@ -18,3 +18,16 @@ def sample_frames(video: Path, every: float = 2.0) -> list[tuple[float, bytes]]:
         index += 1
     capture.release()
     return samples
+
+
+
+def read_frame(video: Path, t: float) -> bytes:
+    """The frame shown at time t (seconds), as JPEG bytes."""
+    capture = cv2.VideoCapture(str(video))
+    fps = capture.get(cv2.CAP_PROP_FPS)
+    capture.set(cv2.CAP_PROP_POS_FRAMES, round(t * fps))
+    ok, image = capture.read()
+    capture.release()
+    if not ok:
+        raise ValueError(f"no frame at {t} s in {video.name}")
+    return cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 90])[1].tobytes()
