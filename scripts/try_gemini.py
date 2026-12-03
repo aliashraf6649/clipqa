@@ -14,6 +14,6 @@ frame = Path("data/MOT17/train/MOT17-09-FRCNN/img1/000301.jpg").read_bytes()  # 
 question = "How many people can you see in this image? Answer with one number."
 for model in ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash", "gemini-4-hydrogen"]:
     try:
-        print(f"\n{model}: {ask_model(question, [frame], model=model, thinking='low')}\n")
+                print(f"\n{model}: {ask_model([frame, question], model=model, thinking='low')}\n")
     except Exception as error:  # a quick survey: report the failure and move on to the next model
         print(f"\n{model}: FAILED with {type(error).__name__}: {str(error)[:200]}\n")

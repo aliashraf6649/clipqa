@@ -1,0 +1,41 @@
+{"id": "02-01", "answer": 8, "evidence_seconds": [4.0, 6.0], "input_tokens": 11186, "output_tokens": 33, "thinking_tokens": 0, "seconds": 13.9}
+{"id": "02-02", "answer": 6, "evidence_seconds": [14.0, 16.0], "input_tokens": 11187, "output_tokens": 35, "thinking_tokens": 0, "seconds": 7.0}
+{"id": "02-03", "answer": 25, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0], "input_tokens": 11187, "output_tokens": 74, "thinking_tokens": 0, "seconds": 47.5}
+{"id": "02-04", "answer": 12, "evidence_seconds": [10.0, 12.0, 14.0], "input_tokens": 11194, "output_tokens": 43, "thinking_tokens": 0, "seconds": 15.4}
+{"id": "02-05", "answer": 0, "evidence_seconds": [], "input_tokens": 11187, "output_tokens": 19, "thinking_tokens": 0, "seconds": 14.2}
+{"id": "02-06", "answer": 6, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0], "input_tokens": 11188, "output_tokens": 58, "thinking_tokens": 0, "seconds": 8.7}
+{"id": "02-07", "answer": "no", "evidence_seconds": [], "input_tokens": 11181, "output_tokens": 19, "thinking_tokens": 0, "seconds": 52.8}
+{"id": "02-08", "answer": 10, "evidence_seconds": [0.0], "input_tokens": 11186, "output_tokens": 24, "thinking_tokens": 0, "seconds": 8.2}
+{"id": "04-01", "answer": "white", "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0, 22.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0], "input_tokens": 20059, "output_tokens": 121, "thinking_tokens": 0, "seconds": 14.5}
+{"id": "04-02", "answer": 45, "evidence_seconds": [10.0], "input_tokens": 20059, "output_tokens": 25, "thinking_tokens": 0, "seconds": 16.4}
+{"id": "04-03", "answer": 36, "evidence_seconds": [30.0], "input_tokens": 20060, "output_tokens": 25, "thinking_tokens": 0, "seconds": 15.3}
+{"id": "04-04", "answer": 45, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0, 22.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0], "input_tokens": 20055, "output_tokens": 143, "thinking_tokens": 0, "seconds": 15.8}
+{"id": "04-05", "answer": 68, "evidence_seconds": [10.0, 12.0, 14.0, 16.0, 18.0, 20.0], "input_tokens": 20066, "output_tokens": 64, "thinking_tokens": 0, "seconds": 14.1}
+{"id": "04-06", "answer": 2, "evidence_seconds": [12.0, 14.0], "input_tokens": 20059, "output_tokens": 35, "thinking_tokens": 0, "seconds": 19.7}
+{"id": "04-07", "answer": 2, "evidence_seconds": [0.0, 2.0], "input_tokens": 20059, "output_tokens": 33, "thinking_tokens": 0, "seconds": 17.6}
+{"id": "04-08", "answer": "yes", "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0, 22.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0], "input_tokens": 20056, "output_tokens": 142, "thinking_tokens": 0, "seconds": 12.5}
+{"id": "09-01", "answer": 10, "evidence_seconds": [10.0], "input_tokens": 10078, "output_tokens": 25, "thinking_tokens": 0, "seconds": 11.0}
+{"id": "09-02", "answer": 2, "evidence_seconds": [2.0, 4.0], "input_tokens": 10079, "output_tokens": 33, "thinking_tokens": 0, "seconds": 14.9}
+{"id": "09-03", "answer": "no", "evidence_seconds": [], "input_tokens": 10072, "output_tokens": 19, "thinking_tokens": 0, "seconds": 13.2}
+{"id": "09-04", "answer": 1, "evidence_seconds": [14.0, 16.0], "input_tokens": 10078, "output_tokens": 35, "thinking_tokens": 0, "seconds": 13.7}
+{"id": "09-05", "answer": 26, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0], "input_tokens": 10074, "output_tokens": 68, "thinking_tokens": 0, "seconds": 10.8}
+{"id": "09-06", "answer": 8, "evidence_seconds": [2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0], "input_tokens": 10078, "output_tokens": 66, "thinking_tokens": 0, "seconds": 50.0}
+{"id": "09-07", "answer": 10, "evidence_seconds": [0.0, 2.0, 4.0], "input_tokens": 10084, "output_tokens": 34, "thinking_tokens": 0, "seconds": 8.9}
+{"id": "09-08", "answer": "yes", "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0], "input_tokens": 10071, "output_tokens": 55, "thinking_tokens": 0, "seconds": 8.0}
+{"id": "09-09", "answer": "no", "evidence_seconds": [], "input_tokens": 10073, "output_tokens": 19, "thinking_tokens": 0, "seconds": 11.5}
+{"id": "09-10", "answer": 4, "evidence_seconds": [2.0, 8.0, 10.0, 12.0], "input_tokens": 10075, "output_tokens": 48, "thinking_tokens": 0, "seconds": 12.5}
+{"id": "09-11", "answer": 2, "evidence_seconds": [8.0], "input_tokens": 10079, "output_tokens": 27, "thinking_tokens": 0, "seconds": 11.4}
+{"id": "39051-01", "answer": 26, "evidence_seconds": [26, 28, 30], "input_tokens": 25596, "output_tokens": 37, "thinking_tokens": 0, "seconds": 14.2}
+{"id": "39051-02", "answer": "yellow and white", "evidence_seconds": [26.0, 28.0, 30.0], "input_tokens": 25605, "output_tokens": 44, "thinking_tokens": 0, "seconds": 55.7}
+{"id": "39051-03", "answer": 12, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 20.0, 22.0, 26.0], "input_tokens": 25598, "output_tokens": 86, "thinking_tokens": 0, "seconds": 50.5}
+{"id": "39051-04", "answer": 12, "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0, 22.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0, 36.0, 38.0, 40.0, 42.0, 44.0], "input_tokens": 25603, "output_tokens": 152, "thinking_tokens": 0, "seconds": 19.5}
+{"id": "39051-05", "answer": 4, "evidence_seconds": [30.0], "input_tokens": 25602, "output_tokens": 24, "thinking_tokens": 0, "seconds": 25.0}
+{"id": "39051-06", "answer": "no", "evidence_seconds": [], "input_tokens": 25597, "output_tokens": 19, "thinking_tokens": 0, "seconds": 13.9}
+{"id": "39051-07", "answer": 4, "evidence_seconds": [20.0, 22.0, 24.0, 26.0, 28.0, 30.0], "input_tokens": 25609, "output_tokens": 63, "thinking_tokens": 0, "seconds": 12.7}
+{"id": "40901-01", "answer": 28.0, "evidence_seconds": [28.0, 30.0, 32.0, 34.0], "input_tokens": 30036, "output_tokens": 52, "thinking_tokens": 0, "seconds": 16.1}
+{"id": "40901-02", "answer": "white", "evidence_seconds": [28.0, 30.0, 32.0, 34.0, 36.0], "input_tokens": 30039, "output_tokens": 48, "thinking_tokens": 0, "seconds": 7.4}
+{"id": "40901-03", "answer": 2, "evidence_seconds": [28.0, 30.0], "input_tokens": 30039, "output_tokens": 35, "thinking_tokens": 0, "seconds": 47.0}
+{"id": "40901-04", "answer": 2, "evidence_seconds": [28.0, 30.0], "input_tokens": 30039, "output_tokens": 35, "thinking_tokens": 0, "seconds": 11.9}
+{"id": "40901-05", "answer": 2, "evidence_seconds": [28.0, 30.0, 32.0, 34.0], "input_tokens": 30033, "output_tokens": 49, "thinking_tokens": 0, "seconds": 10.8}
+{"id": "40901-06", "answer": "yes", "evidence_seconds": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0, 20.0, 22.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0, 36.0, 38.0, 40.0, 42.0, 44.0, 46.0, 48.0, 50.0, 52.0], "input_tokens": 30036, "output_tokens": 175, "thinking_tokens": 0, "seconds": 13.3}
+{"id": "40901-07", "answer": "yes", "evidence_seconds": [0.0, 2.0, 4.0, 10.0, 12.0, 14.0, 24.0, 26.0, 28.0, 30.0, 32.0, 34.0, 44.0, 46.0, 48.0, 50.0, 52.0], "input_tokens": 30034, "output_tokens": 117, "thinking_tokens": 0, "seconds": 10.3}

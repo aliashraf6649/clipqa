@@ -36,22 +36,27 @@ def _client() -> genai.Client:
         timeout=TIMEOUT_MS, retry_options=types.HttpRetryOptions(attempts=ATTEMPTS)))
 
 
-def ask_model(prompt: str, images: list[bytes] | None = None, model: str = MODEL,
-              thinking: str | None = None) -> Reply:
-    """Send a text prompt plus optional JPEG images; return the reply and its cost.
+def ask_model(content: list[str | bytes], model: str = MODEL, thinking: str | None = None,
+              schema: dict | None = None) -> Reply:
+    """Send text and JPEG images, in order; return the reply and its cost.
 
-    `thinking` sets how much the model reasons before answering ("low", "medium",
-    "high"); None keeps the model's default.
+    Strings are sent as text and bytes as JPEG images, so a caption can sit right
+    before its image. `thinking` sets how much the model reasons before answering
+    ("low", "medium", "high"; None keeps the model's default). With a JSON `schema`,
+    the reply text is JSON that matches it.
     """
     parts = [
-        {"type": "image", "data": base64.b64encode(image).decode("utf-8"), "mime_type": "image/jpeg"}
-        for image in images or []
+        {"type": "text", "text": item} if isinstance(item, str)
+        else {"type": "image", "data": base64.b64encode(item).decode("utf-8"), "mime_type": "image/jpeg"}
+        for item in content
     ]
-    options = {"generation_config": {"thinking_level": thinking}} if thinking else {}
+    options = {}
+    if thinking:
+        options["generation_config"] = {"thinking_level": thinking}
+    if schema:
+        options["response_format"] = {"type": "text", "mime_type": "application/json", "schema": schema}
     start = time.perf_counter()
-    interaction = _client().interactions.create(
-        model=model, input=parts + [{"type": "text", "text": prompt}], **options
-    )
+    interaction = _client().interactions.create(model=model, input=parts, **options)
     usage = interaction.usage
     return Reply(
         text=interaction.output_text,
